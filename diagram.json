@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "author": "MURALI V",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 58.2, "left": -67.8, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic1", "top": -56.1, "left": 159.1, "attrs": {} },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -45.6,
+      "left": 49.8,
+      "attrs": { "volume": "0.1" }
+    }
+  ],
+  "connections": [
+    [ "uno:6", "bz1:2", "red", [ "v-19.2", "h-15.5" ] ],
+    [ "uno:9", "ultrasonic1:TRIG", "blue", [ "v96", "h154.4" ] ],
+    [ "uno:10", "ultrasonic1:ECHO", "gold", [ "v38.4", "h163.9" ] ],
+    [ "ultrasonic1:VCC", "uno:5V", "red", [ "v134.4", "h-134.4" ] ],
+    [ "ultrasonic1:GND", "uno:GND.3", "black", [ "v230.4", "h-145.2" ] ],
+    [ "uno:GND.1", "bz1:1", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
